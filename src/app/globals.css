@@ -4,33 +4,33 @@
 
 @layer base {
   :root {
-    --background: 51 71% 90%; /* Desaturated gold #FAF4D3 */
-    --foreground: 30 30% 20%; /* Dark brown #453823 */
+    --background: 220 40% 5%;
+    --foreground: 210 40% 95%;
 
-    --card: 51 71% 95%; /* Lighter desaturated gold */
-    --card-foreground: 30 30% 20%;
+    --card: 220 40% 10%;
+    --card-foreground: 210 40% 95%;
 
-    --popover: 51 71% 95%;
-    --popover-foreground: 30 30% 20%;
+    --popover: 220 40% 10%;
+    --popover-foreground: 210 40% 95%;
 
-    --primary: 30 60% 50%; /* Bronze #CD7F32 */
-    --primary-foreground: 30 20% 98%;
+    --primary: 45 90% 60%;
+    --primary-foreground: 220 40% 5%;
 
-    --secondary: 30 60% 80%; /* Lighter bronze */
-    --secondary-foreground: 30 30% 20%;
+    --secondary: 220 20% 25%;
+    --secondary-foreground: 210 40% 95%;
 
-    --muted: 51 71% 93%;
-    --muted-foreground: 30 20% 40%;
+    --muted: 220 20% 20%;
+    --muted-foreground: 210 40% 70%;
 
-    --accent: 51 100% 50%; /* Gold #FFD700 */
-    --accent-foreground: 30 30% 20%;
+    --accent: 45 90% 50%;
+    --accent-foreground: 220 40% 5%;
 
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 70% 50%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 30 40% 70%;
-    --input: 51 71% 95%;
-    --ring: 30 60% 50%; /* Bronze */
+    --border: 220 40% 20%;
+    --input: 220 40% 15%;
+    --ring: 45 90% 60%;
 
     --radius: 0.5rem;
   }
