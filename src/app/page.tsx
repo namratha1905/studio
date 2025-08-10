@@ -1,8 +1,8 @@
-import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { FlyingBroom } from '@/components/FlyingBroom';
 import { PageHeader } from '@/components/common/PageHeader';
+import { BookOpen, Film, Users, Sparkles } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -14,17 +14,10 @@ export default function Home() {
       />
 
       <div className="grid gap-8 md:grid-cols-2">
-        <Card className="hover:shadow-2xl transition-shadow duration-300">
+        <Card className="hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center text-center">
           <CardHeader>
-            <Image
-              src="https://placehold.co/600x400.png"
-              alt="Books"
-              width={600}
-              height={400}
-              className="rounded-t-lg object-cover"
-              data-ai-hint="books library"
-            />
-            <CardTitle className="mt-4 font-headline">The Books</CardTitle>
+            <BookOpen className="h-12 w-12 mx-auto text-primary mb-4" />
+            <CardTitle className="font-headline">The Books</CardTitle>
             <CardDescription>Explore the seven-book series that started it all.</CardDescription>
           </CardHeader>
           <CardContent>
@@ -32,17 +25,10 @@ export default function Home() {
           </CardContent>
         </Card>
         
-        <Card className="hover:shadow-2xl transition-shadow duration-300">
+        <Card className="hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center text-center">
           <CardHeader>
-            <Image
-              src="https://placehold.co/600x400.png"
-              alt="Movies"
-              width={600}
-              height={400}
-              className="rounded-t-lg object-cover"
-              data-ai-hint="movie film"
-            />
-            <CardTitle className="mt-4 font-headline">The Movies</CardTitle>
+            <Film className="h-12 w-12 mx-auto text-primary mb-4" />
+            <CardTitle className="font-headline">The Movies</CardTitle>
             <CardDescription>From the Sorcerer's Stone to the Deathly Hallows.</CardDescription>
           </CardHeader>
           <CardContent>
@@ -50,17 +36,10 @@ export default function Home() {
           </CardContent>
         </Card>
 
-        <Card className="hover:shadow-2xl transition-shadow duration-300">
+        <Card className="hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center text-center">
           <CardHeader>
-            <Image
-              src="https://placehold.co/600x400.png"
-              alt="Characters"
-              width={600}
-              height={400}
-              className="rounded-t-lg object-cover"
-              data-ai-hint="portrait gallery"
-            />
-            <CardTitle className="mt-4 font-headline">The Characters</CardTitle>
+            <Users className="h-12 w-12 mx-auto text-primary mb-4" />
+            <CardTitle className="font-headline">The Characters</CardTitle>
             <CardDescription>Meet the witches, wizards, and magical creatures.</CardDescription>
           </CardHeader>
           <CardContent>
@@ -68,17 +47,10 @@ export default function Home() {
           </CardContent>
         </Card>
         
-        <Card className="hover:shadow-2xl transition-shadow duration-300">
+        <Card className="hover:shadow-2xl transition-shadow duration-300 flex flex-col items-center text-center">
           <CardHeader>
-            <Image
-              src="https://placehold.co/600x400.png"
-              alt="Behind the Scenes"
-              width={600}
-              height={400}
-              className="rounded-t-lg object-cover"
-              data-ai-hint="film set"
-            />
-            <CardTitle className="mt-4 font-headline">Behind the Magic</CardTitle>
+            <Sparkles className="h-12 w-12 mx-auto text-primary mb-4" />
+            <CardTitle className="font-headline">Behind the Magic</CardTitle>
             <CardDescription>The making of a global phenomenon.</CardDescription>
           </CardHeader>
           <CardContent>
